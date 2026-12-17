@@ -2,7 +2,7 @@
 
 A dream mode for AI agents. It writes idea prompts you can schedule nightly and pairs notes that are related but far apart, drawn from your own notes, and it learns from what you keep or toss. No LLM, no network.
 
-**Get it:** ArcturionMuse: Agent Dream Kit on Gumroad (link coming soon) · $49 · commercial software from Arcturion Technologies. This page describes the product; the source ships with the kit.
+**Get it:** [ArcturionMuse: Agent Dream Kit on Gumroad](https://arcturiontech.gumroad.com/l/agent-dream-kit) · $49 · commercial software from Arcturion Technologies. This page describes the product; the source ships with the kit.
 
 ## The problem
 
